@@ -1,0 +1,9 @@
+.git
+node_modules
+.env
+.tmp
+dist
+build
+.strapi
+public/uploads/*
+!public/uploads/.gitkeep

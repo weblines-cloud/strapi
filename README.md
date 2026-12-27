@@ -8,7 +8,7 @@ A Strapi 5 headless CMS with an example `Article` collection, ready to deploy on
 - Health check path: `/_health` (204, no body).
 - Database from `DATABASE_URL` (`postgres://` or `mysql://`), set for you when you link a Weblines database. Without it: SQLite in `.tmp/`, recreated on every deploy.
 - Published articles are readable without a token: `GET /api/articles` (`src/index.ts` grants it on start).
-- Trusts the platform's HTTPS proxy (`proxy.koa`), so the admin login cookie is marked `Secure`.
+- Trusts the platform's HTTPS proxy (`proxy.koa`), so the admin login cookie is marked `Secure` (without it, login still works but the cookie isn't `Secure`).
 - Builds from the `Dockerfile` in this repo; runs as the `node` user. Telemetry and update checks are off.
 
 ## Required variables

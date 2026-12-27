@@ -8,7 +8,7 @@ const config = ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Server =>
   // in emails and for the admin panel's own URL.
   url: env('PUBLIC_URL', ''),
   // The app sits behind the platform's HTTPS proxy. Without this, Koa thinks
-  // every request is plain HTTP and refuses to set the admin's secure cookie.
+  // every request is plain HTTP and the admin's login cookie loses its Secure flag.
   proxy: { koa: env.bool('IS_PROXIED', true) },
   app: {
     keys: env.array('APP_KEYS')!,
